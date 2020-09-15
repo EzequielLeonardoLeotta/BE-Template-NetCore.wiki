@@ -7,3 +7,4 @@ El template incluye:
 * Inyección de dependencia en servicios y Startup
 * GitIgnore
 * Response genérico
+* ConnectionString para base de datos local en SQL Server
